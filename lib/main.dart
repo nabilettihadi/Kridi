@@ -20,10 +20,7 @@ class KridiApp extends StatelessWidget {
         GlobalWidgetsLocalizations.delegate,
         GlobalCupertinoLocalizations.delegate,
       ],
-      theme: ThemeData(
-        colorSchemeSeed: const Color(0xFF0F7B5F),
-        useMaterial3: true,
-      ),
+      theme: ThemeData(colorSchemeSeed: const Color(0xFF0F7B5F), useMaterial3: true),
       home: const HomeScreen(),
     );
   }
